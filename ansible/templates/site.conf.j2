@@ -1,0 +1,7 @@
+server {
+    listen 80 default_server;
+    root /var/www/html;
+    index index.html;
+    location = /summary.json { alias /out/summary.json; default_type application/json; }
+    location = /summary.xml { alias /out/summary.xml; default_type application/xml; }
+}
